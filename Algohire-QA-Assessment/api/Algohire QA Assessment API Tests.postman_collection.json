@@ -1,0 +1,281 @@
+{
+  "info": {
+    "_postman_id": "1f128212-7202-4304-a94f-1e0cc50e3290",
+    "name": "Algohire QA Assessment API Tests",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60741344"
+  },
+  "item": [
+    {
+      "name": "Get data",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "postman-echo.com/get",
+          "host": [
+            "postman-echo",
+            "com"
+          ],
+          "path": [
+            "get"
+          ]
+        },
+        "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+      },
+      "response": []
+    },
+    {
+      "name": "Post data",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"name\": \"Add your name in the body\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "postman-echo.com/post",
+          "host": [
+            "postman-echo",
+            "com"
+          ],
+          "path": [
+            "post"
+          ]
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "get all rooms",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationintesting.online/ui-api/room",
+          "protocol": "https",
+          "host": [
+            "automationintesting",
+            "online"
+          ],
+          "path": [
+            "ui-api",
+            "room"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get all rooms",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://automationintesting.online/ui-api/room",
+              "protocol": "https",
+              "host": [
+                "automationintesting",
+                "online"
+              ],
+              "path": [
+                "ui-api",
+                "room"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 05 Dec 2026 08:35:33 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "vary",
+              "value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+            },
+            {
+              "key": "x-railway-request-id",
+              "value": "nKGyCjOuTfKVnvmYN8N_Fg"
+            },
+            {
+              "key": "x-railway-edge",
+              "value": "iad1"
+            },
+            {
+              "key": "x-hikari-trace",
+              "value": "iad1.fp5t"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tnuRUpykD7ldIIDevbhjlQWrdal38ym23X4WjpURaNFOeVauO79vev4NJAvQm%2Bf0zUVRgbM%2FhNMs37CKAwhIXBfTpINZC17Lb3sDFwx5zIXi0TE%2FZH%2F5IhabghSkmeRdPVcagGcWYNroYBPgeQ%3D%3D\"}]}"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "a651b7d3ad782012-IAD"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"rooms\": [\n    {\n      \"accessible\": true,\n      \"description\": \"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\n      \"features\": [\n        \"TV\",\n        \"WiFi\",\n        \"Safe\"\n      ],\n      \"image\": \"/images/room1.jpg\",\n      \"roomName\": \"101\",\n      \"roomPrice\": 100,\n      \"roomid\": 1,\n      \"type\": \"Single\"\n    },\n    {\n      \"accessible\": true,\n      \"description\": \"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\n      \"features\": [\n        \"TV\",\n        \"Radio\",\n        \"Safe\"\n      ],\n      \"image\": \"/images/room2.jpg\",\n      \"roomName\": \"102\",\n      \"roomPrice\": 150,\n      \"roomid\": 2,\n      \"type\": \"Double\"\n    },\n    {\n      \"accessible\": true,\n      \"description\": \"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\n      \"features\": [\n        \"Radio\",\n        \"WiFi\",\n        \"Safe\"\n      ],\n      \"image\": \"/images/room3.jpg\",\n      \"roomName\": \"103\",\n      \"roomPrice\": 225,\n      \"roomid\": 3,\n      \"type\": \"Suite\"\n    },\n    {\n      \"accessible\": false,\n      \"description\": \"Please enter a description for this room\",\n      \"features\": [\n        \"WiFi\",\n        \"TV\",\n        \"Radio\",\n        \"Refreshments\",\n        \"Safe\",\n        \"Views\"\n      ],\n      \"image\": \"https://www.mwtestconsultancy.co.uk/img/room1.jpg\",\n      \"roomName\": \"105\",\n      \"roomPrice\": 99,\n      \"roomid\": 4,\n      \"type\": \"Single\"\n    },\n    {\n      \"accessible\": false,\n      \"description\": \"Please enter a description for this room\",\n      \"features\": [\n        \"WiFi\",\n        \"TV\",\n        \"Radio\",\n        \"Refreshments\",\n        \"Safe\",\n        \"Views\"\n      ],\n      \"image\": \"https://www.mwtestconsultancy.co.uk/img/room1.jpg\",\n      \"roomName\": \"101\",\n      \"roomPrice\": 150,\n      \"roomid\": 5,\n      \"type\": \"Double\"\n    }\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Branding",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationintesting.online/ui-api/branding",
+          "protocol": "https",
+          "host": [
+            "automationintesting",
+            "online"
+          ],
+          "path": [
+            "ui-api",
+            "branding"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Booking - Invalid Email",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"roomid\": 1,\r\n  \"firstname\": \"Test\",\r\n  \"lastname\": \"User\",\r\n  \"email\": \"testuser@example.com\",\r\n  \"phone\": \"98765432101\",\r\n  \"bookingdates\": {\r\n    \"checkin\": \"2026-12-12\",\r\n    \"checkout\": \"2026-12-13\"\r\n  },\r\n  \"depositpaid\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://automationintesting.online/ui-api/booking",
+          "protocol": "https",
+          "host": [
+            "automationintesting",
+            "online"
+          ],
+          "path": [
+            "ui-api",
+            "booking"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DQ-02 Zero Night Booking",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://restful-booker.herokuapp.com/booking",
+          "protocol": "https",
+          "host": [
+            "restful-booker",
+            "herokuapp",
+            "com"
+          ],
+          "path": [
+            "booking"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DQ-06 Zero Booking Price.",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://restful-booker.herokuapp.com/booking",
+          "protocol": "https",
+          "host": [
+            "restful-booker",
+            "herokuapp",
+            "com"
+          ],
+          "path": [
+            "booking"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
