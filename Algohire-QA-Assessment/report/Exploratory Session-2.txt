@@ -1,0 +1,53 @@
+
+--
+# Exploratory Session 2 — Contact Form Validation
+
+## Session Details
+- **Application:** Shady Meadows B&B — `automationintesting.online`
+- **Area:** Contact form
+- **Charter:** Explore contact form required-field and input-length validation, then verify a valid submission.
+- **Environment:** Browser and device details to be recorded separately.
+- **Duration:** Enter the actual session duration.
+
+## What I Tried
+1. Submitted the contact form with required fields empty.
+2. Reviewed the validation messages.
+3. Entered valid test data, including an 11-digit phone number.
+4. Submitted the completed form.
+
+## What I Observed
+- The form displayed required-field messages for:
+  - Phone
+  - Name
+  - Subject
+  - Message
+  - Email
+- Phone length validation stated that the phone must be between 11 and 21 characters.
+- Subject length validation stated that the subject must be between 5 and 100 characters.
+- Message length validation stated that the message must be between 20 and 2000 characters.
+- After entering valid data and submitting, the page displayed: **“Thank you for getting in touch.”**
+
+## Surprises
+- The phone field rejected a phone number that did not meet the minimum length.
+- The valid submission was accepted after entering an 11-digit phone number.
+
+## Bugs Found
+- **No confirmed bug from this session.** The observed required-field and length validation appeared to work as expected.
+- The form’s behavior after submission (for example, whether the form clears or remains visible) was not confirmed in this session.
+
+## Questions / Follow-up
+- Are phone numbers required to contain 11–21 characters, or should the rule validate actual phone-number formats?
+- Should the form clear after a successful submission, or remain populated?
+
+## Coverage
+- Required-field validation: covered
+- Phone length validation: covered
+- Subject length validation: covered
+- Message length validation: covered
+- Valid contact form submission: covered
+- Email format validation: not verified
+- Boundary values for subject/message lengths: not verified
+- Post-submit form reset behavior: not verified
+
+## Heuristic
+**Boundary Value Analysis** — explored the phone, subject, and message length rules, along with required-field validation.
