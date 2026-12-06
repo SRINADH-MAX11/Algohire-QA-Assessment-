@@ -1,3 +1,4 @@
+
 # Algohire QA Engineer Assessment
 
 **Project:** Shady Meadows B&B  
@@ -5,72 +6,80 @@
 **Role:** QA Engineer  
 **Prepared by:** Srinadh Dakuri
 
-## Project Overview
+## 1. Project Overview
 
-This repository contains my QA assessment work, including exploratory testing, test case design, API testing, SQL data auditing, bug reports, and test strategy.
+This repository contains my QA Engineer assessment work, covering exploratory testing, test case design, API testing, SQL database auditing, defect reporting, and test strategy.
 
-## Repository Structure
+The objective was to evaluate the functionality, reliability, validation, and data integrity of the Shady Meadows B&B application.
+
+## 2. Repository Structure
 
 ```text
 Algohire-QA-Assessment/
 │
 ├── api/
-│   └── Postman API collection (JSON)
-│
-├── automation/
-│   └── Automation-related files
+│   └── Postman collection (JSON)
 │
 ├── evidence/
-│   └── Screenshots of testing results
+│   └── Testing screenshots and evidence
 │
 ├── report/
 │   ├── report.pdf
-│   └── Exploratory Session 1
+│   └── exploratory-session-1.txt
 │
 ├── sql/
 │   └── queries.sql
 │
-├── testcases/
+├── test  cases/
 │   └── test_cases.xlsx
 │
 └── README.md
 ```
 
-## Testing Activities
+## 3. Testing Activities
 
 1. Exploratory testing of the booking website.
-2. Design of 35 functional and non-functional test cases.
-3. API testing using Postman.
-4. Database auditing using SQL.
-5. Identification and documentation of defects.
-6. Preparation of a test strategy and recommendations.
+2. Design and documentation of 35 test cases.
+3. API testing using Postman with 21 requests.
+4. Database auditing using SQL queries.
+5. Identification and documentation of 8 defects.
+6. Preparation of a risk-based test strategy and recommendations.
 
-## Tools Used
+## 4. Tools Used
 
 - Postman – API testing
 - SQL – Database auditing
 - Microsoft Excel – Test case documentation
+- Google Chrome – Website testing and browser inspection
 - Notepad – Exploratory testing notes
-- Microsoft Word – Assessment reporting
+- Microsoft Word – Report preparation
 
-## Key Findings
+## 5. Key Findings
 
-- Invalid booking date ranges.
+- Invalid booking date scenarios.
 - Duplicate room numbers.
 - Missing room and guest references.
 - Overlapping confirmed bookings.
-- Invalid or missing room prices.
+- Missing and zero room prices.
 - Payment data inconsistencies.
-- API input validation issues.
+- API input validation concerns.
 
-## How to Review
+## 6. How to Review
 
-- Open `report/report.pdf` for the assessment summary.
-- Open `testcases/test_cases.xlsx` for test cases.
-- Open `sql/queries.sql` for SQL audit queries.
-- Import the JSON collection from `api/` into Postman.
-- Review screenshots in `evidence/`.
+- `report/report.pdf` – Complete assessment report.
+- `test  cases/test_cases.xlsx` – Test cases and automation candidates.
+- `sql/queries.sql` – SQL audit queries.
+- `api/` – Import the Postman collection into Postman.
+- `evidence/` – Screenshots and testing evidence.
 
-## Conclusion
+## 7. AI Usage Declaration
 
-This assessment demonstrates my approach to software quality assurance through structured test design, exploratory testing, API validation, SQL auditing, and defect documentation.
+I used ChatGPT to help organize test ideas, improve bug report wording, and structure the test strategy. I executed the tests and reviewed the results myself.
+
+## 8. Video Walkthrough
+
+**Video link:** To be added after recording and uploading the assessment walkthrough.
+
+## 9. Conclusion
+
+This assessment demonstrates my approach to software quality assurance through structured test design, exploratory testing, API validation, SQL auditing, defect documentation, and risk-based test planning.
